@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>carvidev · Desarrollador full stack en formación</title>
+    <meta name="description" content="Portfolio de Javier Carrillo Pérez: formación en desarrollo web (HTML, CSS, JavaScript y React) con foco en full stack.">
+    <meta name="theme-color" content="#121110">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#inicio">carvi<span>dev</span></a>
+
+            <nav aria-label="Principal">
+                <ul class="nav-list">
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#stack">Stack</a></li>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="hero" id="inicio">
+            <div class="container">
+                <h1>Formándome como desarrollador Full-Stack.</h1>
+
+                <p class="hero-lead">
+                    Soy Javier, estudiante de Sistemas Microinformáticos y Redes. Trabajo el front-end con HTML, CSS y JavaScript, estoy aprendiendo React y quiero completar mi perfil con back-end y bases de datos.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="button" href="#proyectos">Ver proyectos</a>
+                    <a class="link" href="#contacto">Contacto</a>
+                </div>
+
+                <dl class="hero-facts">
+                    <div>
+                        <dt>Formación</dt>
+                        <dd>Sistemas Microinformáticos y Redes</dd>
+                    </div>
+                    <div>
+                        <dt>Objetivo</dt>
+                        <dd>Desarrollo full stack</dd>
+                    </div>
+                    <div>
+                        <dt>Aporendiendo</dt>
+                        <dd>React</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section" id="proyectos">
+            <div class="container">
+                <h2 class="section-title">Proyectos</h2>
+
+                <div class="projects">
+                    <article class="project">
+                        <img class="project-image" src="img/proyecto-mediabox.png"
+                            alt="Portada de MediaBox: menú lateral y cuatro servicios: películas y series, música, libros y audiolibros"
+                            width="1903" height="914" loading="lazy">
+
+                        <div class="project-body">
+                            <h3>MediaBox</h3>
+                            <p class="project-summary">
+                                Servidor multimedia en una Raspberry Pi 5 con una portada web que reúne películas, música, libros y audiolibros en un solo sitio.
+                            </p>
+
+                            <dl class="project-details">
+                                <div>
+                                    <dt>Contexto</dt>
+                                    <dd>Proyecto intermodular de Sistemas Microinformáticos y Redes.</dd>
+                                </div>
+                                <div>
+                                    <dt>Qué aprendí</dt>
+                                    <dd>
+                                        <ul class="learn-list">
+                                            <li>Montar y configurar un servidor en una Raspberry Pi 5</li>
+                                            <li>Desplegar servicios con contenedores Docker</li>
+                                            <li>Integrar varios servicios y acceder a ellos desde una única portada</li>
+                                            <li>Maquetar esa portada con HTML y CSS</li>
+                                            <li>Darle interactividad con JavaScript</li>
+                                        </ul>
+                                    </dd>
+                                </div>
+                            </dl>
+
+                            <ul class="tags">
+                                <li>Docker</li>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                            <p class="project-links">
+                                <a class="link" href="https://github.com/carvidev/proyecto-mediabox"
+                                target="_blank" rel="noopener noreferrer">Ver código</a>
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <img class="project-image" src="img/proyecto-aprendeweb.png"
+                            alt="Inicio de Aprende HTML y CSS: índice de lecciones a la izquierda y cinco bloques de contenido"
+                            width="1904" height="915" loading="lazy">
+
+                        <div class="project-body">
+                            <h3>Aprende Web</h3>
+                            <p class="project-summary">
+                                Curso con 22 lecciones, en cinco bloques, para aprender HTML y CSS desde cero.
+                            </p>
+
+                            <dl class="project-details">
+                                <div>
+                                    <dt>Contexto</dt>
+                                    <dd>Proyecto web del ciclo Sistemas Microinformáticos y Redes.</dd>
+                                </div>
+                                <div>
+                                    <dt>Qué aprendí</dt>
+                                    <dd>
+                                        <ul class="learn-list">
+                                            <li>Organizar un curso de 22 lecciones con índice lateral y navegación</li>
+                                            <li>Maquetación responsive con HTML5 y CSS3</li>
+                                            <li>Tablas, formularios y contenido multimedia</li>
+                                            <li>Interactividad con JavaScript: barra de progreso</li>
+                                        </ul>
+                                    </dd>
+                                </div>
+                            </dl>
+
+                            <ul class="tags">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+
+                            <p class="project-links">
+                                <a class="link" href="https://github.com/carvidev/curso-html-css"
+                                target="_blank" rel="noopener noreferrer">Ver código</a>
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="stack">
+            <div class="container">
+                <h2 class="section-title">Stack</h2>
+
+                <div class="stack-groups">
+                    <div class="stack-group">
+                        <h3>Lo uso en mis proyectos</h3>
+                        <ul class="stack-list">
+                            <li>
+                                <strong>HTML y CSS</strong>
+                                Maquetación y estilos de mis proyectos web
+                            </li>
+                            <li>
+                                <strong>JavaScript</strong>
+                                Interactividad en el navegador
+                            </li>
+                            <li>
+                                <strong>Docker</strong>
+                                Contenedores para desplegar servicios
+                            </li>
+                            <li>
+                                <strong>Git y GitHub</strong>
+                                Control de versiones y publicación del código de mis proyectos
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="stack-group">
+                        <h3>Estoy aprendiendo</h3>
+                        <ul class="stack-list">
+                            <li>
+                                <strong>React</strong>
+                                Interfaces construidas con componentes
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="stack-group">
+                        <h3>Siguientes pasos</h3>
+                        <ul class="stack-list">
+                            <li>
+                                <strong>Python</strong>
+                                Lenguaje para la parte de servidor
+                            </li>
+                            <li>
+                                <strong>SQL</strong>
+                                Bases de datos relacionales
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section" id="sobre-mi">
+            <div class="container">
+                <h2 class="section-title">Sobre mí</h2>
+
+                <div class="about">
+                    <div class="about-text">
+                        <p>
+                            Estudio Sistemas Microinformáticos y Redes y quiero dedicarme al desarrollo
+                            full stack.
+                        </p>
+                        <p>
+                            Ahora estoy centrado en el front-end con React y tengo en mi lista Python y SQL para la parte de servidor, además me interesan para del análisis de datos.
+                        </p>
+
+                        <p>
+                            Busco unas prácticas o un primer puesto como desarrollador junior, en un equipo donde seguir aprendiendo.
+                        </p>
+                    </div>
+
+                    <div class="education">
+                        <h3>Formación</h3>
+                        <ul class="education-list">
+                            <li>
+                                <p class="education-date">2025 – actualidad</p>
+                                <p>Sistemas Microinformáticos y Redes · IES Cura Valera</p>
+                            </li>
+                            <li>
+                                <p class="education-date">2013</p>
+                                <p>P.C.P.I. Auxiliar Informático · IES Cura Valera</p>
+                            </li>
+                            <li>
+                                <p class="education-date">2012</p>
+                                <p>Graduado en ESO · IES Cura Valera</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contacto">
+            <div class="container">
+                <h2 class="section-title">Contacto</h2>
+
+                <p class="contact-lead">
+                    Busco unas prácticas o un primer puesto en desarrollo web. Si quieres hablar de un proyecto o de una oportunidad, escríbeme.
+                </p>
+
+                <dl class="contact-list">
+                    <div>
+                        <dt>Correo</dt>
+                        <dd><a class="link" href="mailto:95javicarrillo@gmail.com">95javicarrillo@gmail.com</a></dd>
+                    </div>
+                    <div>
+                        <dt>GitHub</dt>
+                        <dd>
+                            <a class="link" href="https://github.com/carvidev"
+                            target="_blank" rel="noopener noreferrer">github.com/carvidev</a>
+                        </dd>
+                    </div>
+                    <div>
+                        <dt>LinkedIn</dt>
+                        <dd>
+                            <a class="link" href="https://www.linkedin.com/in/javier-carrillo-p%C3%A9rez/"
+                            target="_blank" rel="noopener noreferrer">linkedin.com/in/javier-carrillo-pérez</a>
+                        </dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>carvidev · Desarrollador Web Junior</p>
+            <a class="link" href="#inicio">Volver arriba</a>
+        </div>
+    </footer>
+</body>
+</html>
