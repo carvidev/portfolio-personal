@@ -102,8 +102,6 @@ a {
     padding: 0;
 }
 
-
-.hero-facts dt,
 .project-details dt,
 .contact-list dt,
 .stack-group h3,
@@ -113,6 +111,7 @@ a {
     color: var(--text-muted);
     font-family: var(--font-mono);
     font-size: 0.8125rem;
+    font-weight: 400;
 }
 
 .education h3 {
@@ -195,12 +194,12 @@ h2 {
 .hero-inner {
     display: grid;
     gap: 2rem;
-    align-items: center;
+    place-items: center;
 }
 
 .hero-photo {
-    width: 9rem;
-    height: 9rem;
+    width: 12rem;
+    aspect-ratio: 1;          /* nuevo */
     border-radius: 50%;
     object-fit: cover;
     border: 2px solid var(--line);
@@ -209,7 +208,7 @@ h2 {
 
 @media (min-width: 50rem) {
     .hero-inner {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 2fr 1fr;
         gap: 4rem;
         place-items: center;
         padding-block: 4rem;
@@ -217,10 +216,7 @@ h2 {
 
     .hero-photo {
         width: 18rem;
-        height: 18rem;
         order: 0;
-        grid-column: 2;
-        grid-row: 1 / -1;
     }
 }
 
@@ -243,6 +239,7 @@ h2 {
 
 .project {
     display: grid;
+    align-self: start;
     gap: 2rem;
 }
 
@@ -295,9 +292,8 @@ h2 {
 }
 
 @media (min-width: 50rem) {
-    .project {
+    .projects {
         grid-template-columns: 1fr 1fr;
-        align-items: stretch;
         gap: 3rem;
     }
 
