@@ -198,7 +198,7 @@ h2 {
 }
 
 .hero-photo {
-    width: 12rem;
+    width: 10rem;
     aspect-ratio: 1;          /* nuevo */
     border-radius: 50%;
     object-fit: cover;
